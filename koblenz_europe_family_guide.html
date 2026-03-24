@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Europe Family Travel Guide — Koblenz 2025</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+  :root {
+    --cream: #F7F3EE;
+    --deep: #1A1A2E;
+    --wine: #8B2252;
+    --gold: #C9974A;
+    --teal: #2A7F6F;
+    --slate: #4A5568;
+    --light: #FDFAF6;
+    --border: rgba(26,26,46,0.1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--deep);
+    line-height: 1.7;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    min-height: 100vh;
+    background: var(--deep);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(139,34,82,0.25) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 40% at 80% 80%, rgba(42,127,111,0.2) 0%, transparent 60%);
+  }
+  .cover-tag {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    position: relative;
+  }
+  .cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.05;
+    position: relative;
+    max-width: 800px;
+  }
+  .cover h1 span { color: var(--gold); }
+  .cover-sub {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.65);
+    max-width: 500px;
+    margin: 1.5rem auto 0;
+    position: relative;
+  }
+  .cover-meta {
+    display: flex;
+    gap: 2rem;
+    margin-top: 3rem;
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .cover-badge {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 100px;
+    padding: 8px 20px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+  }
+  .cover-scroll {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.4);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* ── NAV ── */
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(247,243,238,0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+  }
+  .nav-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .nav-link {
+    display: block;
+    padding: 1rem 1.25rem;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--slate);
+    text-decoration: none;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .nav-link:hover { color: var(--wine); border-bottom-color: var(--wine); }
+
+  /* ── SECTIONS ── */
+  .section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+  }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+  .section-intro {
+    font-size: 1rem;
+    color: var(--slate);
+    max-width: 640px;
+    margin-bottom: 3rem;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 0;
+  }
+
+  /* ── DESTINATION CARDS ── */
+  .dest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .dest-card {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .dest-card:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(26,26,46,0.08); }
+  .dest-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+  .dest-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+  .dest-country {
+    font-size: 11px;
+    color: var(--slate);
+    margin-top: 2px;
+  }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 100px;
+  }
+  .pill-green { background: #D1FAE5; color: #065F46; }
+  .pill-blue { background: #DBEAFE; color: #1E40AF; }
+  .pill-amber { background: #FEF3C7; color: #92400E; }
+  .pill-wine { background: #FCE7F3; color: #831843; }
+  .dest-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 1rem;
+  }
+  .stat-box {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 8px 10px;
+  }
+  .stat-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--slate); }
+  .stat-val { font-size: 14px; font-weight: 600; color: var(--deep); }
+  .dest-attractions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 0.75rem;
+  }
+  .attr-tag {
+    font-size: 11px;
+    padding: 3px 9px;
+    border-radius: 100px;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    color: var(--slate);
+  }
+  .kids-note {
+    background: #ECFDF5;
+    border-left: 3px solid var(--teal);
+    border-radius: 0 8px 8px 0;
+    padding: 8px 12px;
+    margin-top: 0.75rem;
+    font-size: 12px;
+    color: #065F46;
+    line-height: 1.5;
+  }
+
+  /* ── INTERNATIONAL TABLE ── */
+  .intl-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .intl-table th {
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--slate);
+    border-bottom: 2px solid var(--border);
+  }
+  .intl-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .intl-table tr:last-child td { border-bottom: none; }
+  .intl-table tr:hover td { background: rgba(201,151,74,0.05); }
+  .country-name { font-weight: 600; }
+  .country-flag { font-size: 18px; margin-right: 6px; }
+
+  /* ── PARIS ITINERARY ── */
+  .day-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+  .day-tab {
+    padding: 8px 18px;
+    border-radius: 100px;
+    border: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    background: transparent;
+    color: var(--slate);
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .day-tab.active, .day-tab:hover {
+    background: var(--wine);
+    color: #fff;
+    border-color: var(--wine);
+  }
+  .day-panel { display: none; }
+  .day-panel.active { display: block; }
+  .day-head {
+    background: var(--deep);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+  }
+  .day-head h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 4px; }
+  .day-head p { font-size: 13px; color: rgba(255,255,255,0.6); }
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: var(--border);
+  }
+  .tl-item { position: relative; margin-bottom: 1.25rem; }
+  .tl-dot {
+    position: absolute;
+    left: -2rem;
+    top: 4px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 2px solid;
+    background: var(--light);
+  }
+  .tl-dot-land { border-color: #1E40AF; }
+  .tl-dot-food { border-color: #92400E; }
+  .tl-dot-park { border-color: #065F46; }
+  .tl-dot-museum { border-color: #5B21B6; }
+  .tl-dot-travel { border-color: var(--slate); }
+  .tl-card {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+  }
+  .tl-time { font-size: 11px; color: var(--slate); letter-spacing: 0.06em; margin-bottom: 4px; }
+  .tl-name { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+  .tl-desc { font-size: 13px; color: var(--slate); line-height: 1.6; }
+  .tl-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 8px; }
+  .tl-tag {
+    font-size: 11px;
+    padding: 2px 9px;
+    border-radius: 100px;
+    font-weight: 500;
+  }
+  .tl-tag-land { background: #DBEAFE; color: #1E40AF; }
+  .tl-tag-food { background: #FEF3C7; color: #92400E; }
+  .tl-tag-park { background: #D1FAE5; color: #065F46; }
+  .tl-tag-museum { background: #EDE9FE; color: #5B21B6; }
+  .tl-tag-tip { background: var(--cream); color: var(--slate); }
+
+  /* ── HOTELS ── */
+  .hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 1.5rem;
+  }
+  .hotel-card {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.2s;
+  }
+  .hotel-card:hover { transform: translateY(-3px); }
+  .hotel-header {
+    background: var(--deep);
+    padding: 1.25rem 1.5rem;
+    color: #fff;
+  }
+  .hotel-arr {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+  .hotel-name { font-family: 'Playfair Display', serif; font-size: 1.15rem; }
+  .hotel-body { padding: 1.25rem 1.5rem; }
+  .hotel-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--wine);
+    margin-bottom: 0.5rem;
+  }
+  .hotel-price span { font-size: 13px; font-weight: 400; color: var(--slate); }
+  .hotel-vibe {
+    font-size: 13px;
+    color: var(--slate);
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+  .hotel-perks { display: flex; flex-wrap: wrap; gap: 5px; }
+  .hotel-perk {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 100px;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    color: var(--slate);
+  }
+  .hotel-rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--slate);
+  }
+  .stars { color: var(--gold); letter-spacing: -1px; }
+
+  /* ── TIPS BOX ── */
+  .tip-banner {
+    background: linear-gradient(135deg, var(--deep) 0%, #2d1b4e 100%);
+    border-radius: 16px;
+    padding: 2rem;
+    color: #fff;
+    margin-bottom: 2rem;
+  }
+  .tip-banner h4 { font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--gold); }
+  .tip-banner p { font-size: 13px; color: rgba(255,255,255,0.8); line-height: 1.7; }
+
+  /* ── BOOKING CHECKLIST ── */
+  .checklist {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .check-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
+  }
+  .check-num {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 50%;
+    background: var(--wine);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .check-text strong { display: block; font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+  .check-text p { font-size: 12px; color: var(--slate); line-height: 1.5; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--deep);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 2rem;
+    font-size: 13px;
+  }
+  footer strong { color: var(--gold); }
+
+  @media (max-width: 600px) {
+    .section { padding: 3rem 1.25rem; }
+    .dest-grid, .hotel-grid, .checklist { grid-template-columns: 1fr; }
+    .dest-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <p class="cover-tag">Family Travel Guide &nbsp;·&nbsp; Summer 2025</p>
+  <h1>Europe from<br><span>Koblenz</span></h1>
+  <p class="cover-sub">A complete guide to destinations, Paris itinerary, hotel picks, and booking tips — for parents &amp; kids aged 9–11</p>
+  <div class="cover-meta">
+    <span class="cover-badge">June 4–7 weekend</span>
+    <span class="cover-badge">Train travel only</span>
+    <span class="cover-badge">6 destinations</span>
+    <span class="cover-badge">4-day Paris deep-dive</span>
+  </div>
+  <p class="cover-scroll">↓ scroll to explore</p>
+</div>
+
+<!-- NAV -->
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <a class="nav-link" href="#germany">Germany</a>
+    <a class="nav-link" href="#international">International</a>
+    <a class="nav-link" href="#paris">Paris Itinerary</a>
+    <a class="nav-link" href="#hotels">Paris Hotels</a>
+    <a class="nav-link" href="#booking">Booking Checklist</a>
+  </div>
+</nav>
+
+<!-- GERMANY SECTION -->
+<section id="germany" class="section">
+  <p class="section-label">Part 1</p>
+  <h2 class="section-title">German destinations from Koblenz</h2>
+  <p class="section-intro">All reachable within 1.5 hours by train — ideal for day trips without losing precious time on the road.</p>
+
+  <div class="dest-grid">
+
+    <div class="dest-card">
+      <div class="dest-card-header">
+        <div>
+          <div class="dest-name">Cologne</div>
+          <div class="dest-country">North Rhine-Westphalia</div>
+        </div>
+        <span class="pill pill-green">Best for kids</span>
+      </div>
+      <div class="dest-stats">
+        <div class="stat-box"><div class="stat-label">Train time</div><div class="stat-val">~1 hr</div></div>
+        <div class="stat-box"><div class="stat-label">Hotel/night</div><div class="stat-val">€80–160</div></div>
+        <div class="stat-box"><div class="stat-label">Ticket (2nd cl.)</div><div class="stat-val">€10–25</div></div>
+        <div class="stat-box"><div class="stat-label">Day trip?</div><div class="stat-val">Very easy</div></div>
+      </div>
+      <div class="dest-attractions">
+        <span class="attr-tag">Cologne Cathedral (free)</span>
+        <span class="attr-tag">Chocolate Museum</span>
+        <span class="attr-tag">Cologne Zoo</span>
+        <span class="attr-tag">Rhine cable car</span>
+        <span class="attr-tag">Phantasialand</span>
+      </div>
+      <div class="kids-note">Chocolate Museum has praline-making workshops for kids 8+. Cathedral tower climb (509 steps!) is a huge hit. Zoo features hippo underwater viewing windows.</div>
+    </div>
+
+    <div class="dest-card">
+      <div class="dest-card-header">
+        <div>
+          <div class="dest-name">Heidelberg</div>
+          <div class="dest-country">Baden-Württemberg</div>
+        </div>
+        <span class="pill pill-blue">Castle + old town</span>
+      </div>
+      <div class="dest-stats">
+        <div class="stat-box"><div class="stat-label">Train time</div><div class="stat-val">~1.5 hr</div></div>
+        <div class="stat-box"><div class="stat-label">Hotel/night</div><div class="stat-val">€90–170</div></div>
+        <div class="stat-box"><div class="stat-label">Route</div><div class="stat-val">via Mannheim</div></div>
+        <div class="stat-box"><div class="stat-label">Day trip?</div><div class="stat-val">Perfect</div></div>
+      </div>
+      <div class="dest-attractions">
+        <span class="attr-tag">Heidelberg Castle ruins</span>
+        <span class="attr-tag">Königstuhl funicular</span>
+        <span class="attr-tag">Old Town walk</span>
+        <span class="attr-tag">Neckar River boats</span>
+        <span class="attr-tag">Heidelberg Zoo</span>
+      </div>
+      <div class="kids-note">Castle funicular ride + exploring massive ruins = a full day adventure. Kids love the Great Tun — world's largest wine barrel inside the castle.</div>
+    </div>
+
+    <div class="dest-card">
+      <div class="dest-card-header">
+        <div>
+          <div class="dest-name">Trier &amp; Moselle Valley</div>
+          <div class="dest-country">Rhineland-Palatinate</div>
+        </div>
+        <span class="pill pill-amber">Scenic + history</span>
+      </div>
+      <div class="dest-stats">
+        <div class="stat-box"><div class="stat-label">Train time</div><div class="stat-val">~1 hr</div></div>
+        <div class="stat-box"><div class="stat-label">Hotel/night</div><div class="stat-val">€70–130</div></div>
+        <div class="stat-box"><div class="stat-label">Route</div><div class="stat-val">Moselle valley</div></div>
+        <div class="stat-box"><div class="stat-label">Day trip?</div><div class="stat-val">Easy half-day</div></div>
+      </div>
+      <div class="dest-attractions">
+        <span class="attr-tag">Porta Nigra (Roman gate)</span>
+        <span class="attr-tag">Roman Amphitheatre</span>
+        <span class="attr-tag">Trier Cathedral (UNESCO)</span>
+        <span class="attr-tag">Cochem castle en route</span>
+        <span class="attr-tag">Vineyard bike paths</span>
+      </div>
+      <div class="kids-note">Germany's oldest city — Roman ruins everywhere. The train ride through the Moselle valley with vineyards and castles is itself a highlight. Most affordable option.</div>
+    </div>
+
+    <div class="dest-card">
+      <div class="dest-card-header">
+        <div>
+          <div class="dest-name">Frankfurt</div>
+          <div class="dest-country">Hesse</div>
+        </div>
+        <span class="pill pill-amber">City + museum</span>
+      </div>
+      <div class="dest-stats">
+        <div class="stat-box"><div class="stat-label">Train time</div><div class="stat-val">~1.5 hr</div></div>
+        <div class="stat-box"><div class="stat-label">Hotel/night</div><div class="stat-val">€90–180</div></div>
+        <div class="stat-box"><div class="stat-label">Route</div><div class="stat-val">Direct ICE/RE</div></div>
+        <div class="stat-box"><div class="stat-label">Day trip?</div><div class="stat-val">Easy</div></div>
+      </div>
+      <div class="dest-attractions">
+        <span class="attr-tag">Senckenberg Museum (dinosaurs!)</span>
+        <span class="attr-tag">Römer old town square</span>
+        <span class="attr-tag">Frankfurt Zoo</span>
+        <span class="attr-tag">Palmengarten</span>
+        <span class="attr-tag">Main River walks</span>
+      </div>
+      <div class="kids-note">Senckenberg is one of the world's largest natural history museums — the dinosaur skeletons are a massive hit. Frankfurt is very well-connected for a solid day trip.</div>
+    </div>
+
+    <div class="dest-card">
+      <div class="dest-card-header">
+        <div>
+          <div class="dest-name">Amsterdam</div>
+          <div class="dest-country">Netherlands</div>
+        </div>
+        <span class="pill pill-wine">Overnight recommended</span>
+      </div>
+      <div class="dest-stats">
+        <div class="stat-box"><div class="stat-label">Train time</div><div class="stat-val">4–5 hr</div></div>
+        <div class="stat-box"><div class="stat-label">Hotel/night</div><div class="stat-val">€120–250</div></div>
+        <div class="stat-box"><div class="stat-label">Route</div><div class="stat-val">via Cologne (1 change)</div></div>
+        <div class="stat-box"><div class="stat-label">Day trip?</div><div class="stat-val">Too far — stay overnight</div></div>
+      </div>
+      <div class="dest-attractions">
+        <span class="attr-tag">NEMO Science Museum</span>
+        <span class="attr-tag">Rijksmuseum (free U18)</span>
+        <span class="attr-tag">Canal boat tour</span>
+        <span class="attr-tag">Anne Frank House</span>
+        <span class="attr-tag">Vondelpark</span>
+      </div>
+      <div class="kids-note">NEMO Science Museum is hands-on and outstanding for 9–11s. Rijksmuseum free for under-18s plus a family quest game. Overnight stay strongly recommended.</div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- INTERNATIONAL SECTION -->
+<section id="international" class="section">
+  <p class="section-label">Part 2</p>
+  <h2 class="section-title">International destinations</h2>
+  <p class="section-intro">All outside Germany, all reachable by train within 6 hours from Koblenz — no flying required.</p>
+
+  <div class="tip-banner">
+    <h4>Koblenz's secret advantage</h4>
+    <p>Koblenz sits at a remarkable rail crossroads. You can reach three different countries (France, Belgium, Luxembourg) all within 3.5 hours. The 11th is an especially good base for mixing an international border-crossing into a family weekend.</p>
+  </div>
+
+  <table class="intl-table">
+    <thead>
+      <tr>
+        <th>Destination</th>
+        <th>Country</th>
+        <th>Train time</th>
+        <th>Route</th>
+        <th>Ticket (2nd cl.)</th>
+        <th>Best for families</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Luxembourg City</strong></td>
+        <td><span class="country-flag">🇱🇺</span>Luxembourg</td>
+        <td>~2.5 hrs</td>
+        <td>via Trier (1 change)</td>
+        <td>€26–35</td>
+        <td>Bock Casemates underground tunnels, UNESCO old town. Best day-trip value.</td>
+      </tr>
+      <tr>
+        <td><strong>Brussels</strong></td>
+        <td><span class="country-flag">🇧🇪</span>Belgium</td>
+        <td>~3–3.5 hrs</td>
+        <td>via Cologne (1 change)</td>
+        <td>€37–90</td>
+        <td>Grand Place, Mini-Europe, Atomium, chocolate shops. Good day-trip or overnight.</td>
+      </tr>
+      <tr>
+        <td><strong>Bruges</strong></td>
+        <td><span class="country-flag">🇧🇪</span>Belgium</td>
+        <td>~4.5 hrs</td>
+        <td>via Cologne + Brussels (2 changes)</td>
+        <td>€45–110</td>
+        <td>Medieval canals, horse-drawn carriages, chocolate everywhere. Pair with Brussels.</td>
+      </tr>
+      <tr>
+        <td><strong>Ghent</strong></td>
+        <td><span class="country-flag">🇧🇪</span>Belgium</td>
+        <td>~4 hrs</td>
+        <td>via Cologne + Brussels (2 changes)</td>
+        <td>€45–100</td>
+        <td>Castle of the Counts, medieval centre, very walkable and less touristy than Bruges.</td>
+      </tr>
+      <tr>
+        <td><strong>Strasbourg</strong></td>
+        <td><span class="country-flag">🇫🇷</span>France</td>
+        <td>~3 hrs</td>
+        <td>via Mannheim/Karlsruhe (1 change)</td>
+        <td>€33–87</td>
+        <td>La Petite France fairytale quarter, Cathedral, Alsatian food. Great day trip.</td>
+      </tr>
+      <tr>
+        <td><strong>Amsterdam</strong></td>
+        <td><span class="country-flag">🇳🇱</span>Netherlands</td>
+        <td>~4–5 hrs</td>
+        <td>via Cologne (1 change)</td>
+        <td>€40–95</td>
+        <td>NEMO, Rijksmuseum (free U18), canals. Overnight recommended.</td>
+      </tr>
+      <tr>
+        <td><strong>Paris</strong></td>
+        <td><span class="country-flag">🇫🇷</span>France</td>
+        <td>~4.75 hrs</td>
+        <td>via Cologne → Paris Nord (1 change)</td>
+        <td>€80–150</td>
+        <td>See full 4-day itinerary below. Multiple days needed to do it justice.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top:2rem; background: var(--light); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem;">
+    <p style="font-size:13px; color: var(--slate); line-height: 1.7;"><strong style="color:var(--deep)">Smart combo for your 4-day weekend:</strong> Luxembourg + Strasbourg (both day-trips, leaving 2 days to enjoy Koblenz itself), or Luxembourg + Brussels/Bruges as a 2-day adventure pairing. Amsterdam and Paris work best as dedicated multi-day trips.</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PARIS ITINERARY -->
+<section id="paris" class="section">
+  <p class="section-label">Part 3</p>
+  <h2 class="section-title">4-day Paris itinerary</h2>
+  <p class="section-intro">Designed for parents + kids aged 9–11. Mix of iconic landmarks, culture, food markets, and parks — paced to keep everyone happy.</p>
+
+  <div class="tip-banner">
+    <h4>Getting there from Koblenz</h4>
+    <p>Train via Cologne to Paris Gare du Nord — fastest service ~4h 45min. Leave Koblenz around 7–8am to arrive by noon. Book on int.bahn.de or thetrainline.com at least 4–6 weeks ahead. Return same route on Day 4 afternoon (~16:00 departure).</p>
+  </div>
+
+  <div class="day-tabs">
+    <button class="day-tab active" onclick="showDay('d1', this)">Day 1 — Arrival &amp; Icons</button>
+    <button class="day-tab" onclick="showDay('d2', this)">Day 2 — Louvre &amp; Left Bank</button>
+    <button class="day-tab" onclick="showDay('d3', this)">Day 3 — Montmartre &amp; Orsay</button>
+    <button class="day-tab" onclick="showDay('d4', this)">Day 4 — Versailles &amp; Home</button>
+  </div>
+
+  <!-- DAY 1 -->
+  <div id="d1" class="day-panel active">
+    <div class="day-head">
+      <h3>Day 1 — Arrival, Eiffel Tower &amp; Seine</h3>
+      <p>Arrive midday · 7th arrondissement · Settle in + iconic landmarks</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-travel"></div>
+        <div class="tl-card">
+          <div class="tl-time">12:00</div>
+          <div class="tl-name">Arrive Paris Gare du Nord</div>
+          <div class="tl-desc">Metro Line 6 to Bir-Hakeim (direct to Eiffel Tower area). Drop bags at hotel. Grab a quick lunch near Rue Cler market street — bakeries, cheese shops, crêpe stands all in one pedestrian street.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">Rue Cler market</span><span class="tl-tag tl-tag-tip">Pre-book hotel near 7th arr.</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-land"></div>
+        <div class="tl-card">
+          <div class="tl-time">14:00</div>
+          <div class="tl-name">Eiffel Tower</div>
+          <div class="tl-desc">Book timed tickets in advance — go to 2nd floor minimum (summit optional). Allow 2 hours. Afternoon light is beautiful. Kids love the elevator ride up and the views stretching in every direction.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">Must pre-book</span><span class="tl-tag tl-tag-tip">€26 adult, €13 child (2nd floor)</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-park"></div>
+        <div class="tl-card">
+          <div class="tl-time">16:30</div>
+          <div class="tl-name">Champ de Mars &amp; Trocadéro</div>
+          <div class="tl-desc">Walk across the Champ de Mars park — great for kids to run around. Cross to Trocadéro for the classic Eiffel Tower photo from above. Free and one of the most iconic views in the world.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-park">Free</span><span class="tl-tag tl-tag-tip">Best Eiffel Tower photo spot</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-park"></div>
+        <div class="tl-card">
+          <div class="tl-time">18:30</div>
+          <div class="tl-name">Berges de Seine riverside walk</div>
+          <div class="tl-desc">Pedestrian-only 2.3km path along the Seine toward the Louvre. Climbing walls, hop-scotch, street performers — kids are naturally entertained. Eiffel Tower lights up at dusk: spectacular.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-park">Free</span><span class="tl-tag tl-tag-tip">Tower lights up at dusk</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">20:00</div>
+          <div class="tl-name">Dinner in the 7th arrondissement</div>
+          <div class="tl-desc">Very family-friendly neighbourhood. Try a traditional brasserie near Rue de Grenelle or Rue Saint-Dominique. Most have kids' menus. Finish with crêpes or macarons.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">French brasserie</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div id="d2" class="day-panel">
+    <div class="day-head">
+      <h3>Day 2 — Louvre, Notre-Dame &amp; Luxembourg Gardens</h3>
+      <p>Full day · 1st, 4th, 5th arrondissements · Culture + iconic history</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">09:00</div>
+          <div class="tl-name">Breakfast at a boulangerie</div>
+          <div class="tl-desc">Paris mornings are made for croissants and pain au chocolat. Find a local boulangerie near your hotel. Avoid tourist cafés near the Louvre — price doubles within one block.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">~€3–5 per person</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-museum"></div>
+        <div class="tl-card">
+          <div class="tl-time">09:30</div>
+          <div class="tl-name">Louvre Museum</div>
+          <div class="tl-desc">World's largest art museum. Focus on highlights with kids: Mona Lisa, Venus de Milo, Winged Victory, Egyptian mummies. The family quest game (ages 7–12) keeps kids engaged. Free for under-18s.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-museum">Free under 18</span><span class="tl-tag tl-tag-land">Must pre-book timed entry</span><span class="tl-tag tl-tag-tip">Allow 2–2.5 hrs max</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-park"></div>
+        <div class="tl-card">
+          <div class="tl-time">12:00</div>
+          <div class="tl-name">Jardin des Tuileries</div>
+          <div class="tl-desc">Right outside the Louvre — formal garden with playgrounds, carousels, and ice cream vendors. Kids can sail miniature boats on the round pond. Perfect lunch-break spot.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-park">Free</span><span class="tl-tag tl-tag-food">Ice cream + crêpe vendors</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-land"></div>
+        <div class="tl-card">
+          <div class="tl-time">13:30</div>
+          <div class="tl-name">Sainte-Chapelle</div>
+          <div class="tl-desc">Hidden gem on Île de la Cité. The stained glass is absolutely jaw-dropping — kids who found Notre-Dame "just a big church" are routinely stunned here. Visit on a sunny afternoon for maximum colour effect.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">€13 adult, free under 18</span><span class="tl-tag tl-tag-tip">Book ahead — lines get long</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-land"></div>
+        <div class="tl-card">
+          <div class="tl-time">15:00</div>
+          <div class="tl-name">Notre-Dame Cathedral</div>
+          <div class="tl-desc">Reopened December 2024 after the fire restoration — exterior and interior both stunning. Free entry. The flower market (Marché aux Fleurs) is right next door. Sundays it becomes a bird market.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">Free entry</span><span class="tl-tag tl-tag-tip">Book timed entry in advance</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-park"></div>
+        <div class="tl-card">
+          <div class="tl-time">16:30</div>
+          <div class="tl-name">Jardin du Luxembourg</div>
+          <div class="tl-desc">Rent miniature sailboats on the pond (€8/30 min), ride the carousel, or catch the puppet theatre. Wonderful playground. One of Paris's most beloved parks and completely free to enter.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-park">Free entry</span><span class="tl-tag tl-tag-tip">Sailboats: €8 per 30 min</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">19:30</div>
+          <div class="tl-name">Dinner in Le Marais</div>
+          <div class="tl-desc">The Marais is lively, walkable, and very family-friendly. Great falafel on Rue des Rosiers, or bistros on stunning Place des Vosges — Paris's most beautiful square and a lovely post-dinner stroll.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">Falafel or bistro</span><span class="tl-tag tl-tag-tip">Place des Vosges after dinner</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div id="d3" class="day-panel">
+    <div class="day-head">
+      <h3>Day 3 — Montmartre, Markets &amp; Musée d'Orsay</h3>
+      <p>Full day · 18th, then 7th/8th arr. · Art + food + hilltop adventure</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">08:30</div>
+          <div class="tl-name">Rue Montorgueil food street</div>
+          <div class="tl-desc">One of the best pedestrian market streets in Paris — packed with bakeries, fromageries, fishmongers, and chocolatiers. Perfect walking breakfast: grab croissants, fruit tarts, and fresh-squeezed OJ.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">Market street</span><span class="tl-tag tl-tag-tip">Best before 10am crowds</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-land"></div>
+        <div class="tl-card">
+          <div class="tl-time">10:00</div>
+          <div class="tl-name">Sacré-Cœur &amp; Montmartre</div>
+          <div class="tl-desc">Take the funicular railway up the hill (Metro ticket valid). Sacré-Cœur is free to enter. Wander cobblestone streets, artists at Place du Tertre, and enjoy panoramic views of Paris from the steps.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">Free entry</span><span class="tl-tag tl-tag-park">Funicular: Metro ticket</span><span class="tl-tag tl-tag-tip">Go before noon for best views</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">12:30</div>
+          <div class="tl-name">Lunch in Montmartre</div>
+          <div class="tl-desc">Charming cafés and bistros along Rue Lepic (where Amélie was set!). Try a classic croque-monsieur, onion soup, or salade niçoise. The neighbourhood has a village-like feel perfect for a relaxed family lunch.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">€12–18 per person</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-museum"></div>
+        <div class="tl-card">
+          <div class="tl-time">14:30</div>
+          <div class="tl-name">Musée d'Orsay</div>
+          <div class="tl-desc">World's finest Impressionist collection in a stunning converted railway station. Free for under-18s. Kids 9–11 connect with the bright, accessible Monet, Renoir, and Van Gogh paintings far more than classical art. Allow 1.5–2 hrs.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-museum">Free under 18</span><span class="tl-tag tl-tag-tip">Book timed entry online</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-land"></div>
+        <div class="tl-card">
+          <div class="tl-time">16:30</div>
+          <div class="tl-name">Arc de Triomphe &amp; Champs-Élysées</div>
+          <div class="tl-desc">Walk the famous Champs-Élysées. Kids enjoy the buzz and street performers. Climb the Arc de Triomphe (284 steps) for a bird's-eye view of all 12 avenues radiating from the roundabout below.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">€13 adult, free under 18</span><span class="tl-tag tl-tag-tip">Climb for the iconic view</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">19:00</div>
+          <div class="tl-name">Dinner + evening Seine cruise</div>
+          <div class="tl-desc">Dine near the river, then board a 1-hour Bateaux Parisiens evening cruise. The city lights on the water are magical — passing the Eiffel Tower, Notre-Dame, and Louvre from the river is one of Paris's great experiences.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">Evening cruise ~€15 adult, €7 child</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div id="d4" class="day-panel">
+    <div class="day-head">
+      <h3>Day 4 — Versailles half-day, then train home</h3>
+      <p>Morning · 45 min by RER C · Leave Paris ~16:00–17:00, arrive Koblenz ~21:00</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-travel"></div>
+        <div class="tl-card">
+          <div class="tl-time">07:30</div>
+          <div class="tl-name">RER C to Versailles</div>
+          <div class="tl-desc">Take RER C from Musée d'Orsay station to Versailles-Château-Rive Gauche (~45 min). Arrive before 9am to beat the crowds — absolutely essential in summer. ~€7 return per person.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-tip">~€7 return/person</span><span class="tl-tag tl-tag-tip">Arrive before 9am!</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-land"></div>
+        <div class="tl-card">
+          <div class="tl-time">09:00</div>
+          <div class="tl-name">Palace of Versailles</div>
+          <div class="tl-desc">Hall of Mirrors and State Apartments are awe-inspiring. Pre-book a timed entry passport ticket. Free for under-18s. Allow 2 hours inside. Kids love the over-the-top opulence and sheer scale of everything.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-land">Free under 18</span><span class="tl-tag tl-tag-tip">Pre-book — sells out fast</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-park"></div>
+        <div class="tl-card">
+          <div class="tl-time">11:00</div>
+          <div class="tl-name">Versailles Gardens &amp; Grand Trianon</div>
+          <div class="tl-desc">Enormous and gorgeous. Kids love running through the fountain areas (musical fountain shows on weekends). Stroll to the Petit Trianon and the Queen's Hamlet — a quirky fake-rustic village Marie Antoinette had built.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-park">Gardens free most days</span><span class="tl-tag tl-tag-tip">Musical fountains Sat &amp; Sun</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-food"></div>
+        <div class="tl-card">
+          <div class="tl-time">13:00</div>
+          <div class="tl-name">Lunch in Versailles town</div>
+          <div class="tl-desc">Quieter and better value than palace cafés. Plenty of brasseries and bakeries near the train station before heading back to Paris for your Koblenz-bound train.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-food">Town centre brasseries</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot tl-dot-travel"></div>
+        <div class="tl-card">
+          <div class="tl-time">14:30</div>
+          <div class="tl-name">Return → Paris → Koblenz</div>
+          <div class="tl-desc">RER C back to Paris. Collect bags from hotel. Head to Gare du Nord for your train home. Change at Cologne Hbf. Arrive Koblenz approximately 21:00. Allow 1.5 hrs Paris → Cologne minimum.</div>
+          <div class="tl-tags"><span class="tl-tag tl-tag-tip">Depart Paris ~16:00–17:00</span><span class="tl-tag tl-tag-tip">Arrive Koblenz ~21:00</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- HOTELS SECTION -->
+<section id="hotels" class="section">
+  <p class="section-label">Part 4</p>
+  <h2 class="section-title">Where to stay in Paris</h2>
+  <p class="section-intro">Six hotels off the tourist trail — in the 9th, 11th, and 13th arrondissements. Authentic neighbourhoods, reasonable prices, and a handful of metro stops to everywhere.</p>
+
+  <div class="hotel-grid">
+
+    <div class="hotel-card">
+      <div class="hotel-header">
+        <div class="hotel-arr">11th arrondissement · Oberkampf</div>
+        <div class="hotel-name">Hôtel Fabric</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">From €140 <span>/night</span></div>
+        <div class="hotel-vibe">Former textile factory transformed into a stylish boutique hotel. High ceilings, exposed brick, industrial character. One family reviewer: "Nice deluxe rooms for 2 adults and a 10-year-old. Metro Oberkampf 5 min walk."</div>
+        <div class="hotel-perks">
+          <span class="hotel-perk">Free hammam + steam room</span>
+          <span class="hotel-perk">Fitness centre</span>
+          <span class="hotel-perk">24h coffee &amp; tea bar</span>
+          <span class="hotel-perk">Triple rooms available</span>
+        </div>
+        <div class="hotel-rating"><span class="stars">★★★★</span> 4.8 / 5 &nbsp;·&nbsp; 539 reviews</div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-header">
+        <div class="hotel-arr">11th arrondissement · Oberkampf</div>
+        <div class="hotel-name">La Nouvelle République</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">From €110 <span>/night</span></div>
+        <div class="hotel-vibe">Best pure value on this list. Retro '70s mustard-and-rust vibe, incredibly warm staff ("sent a glass of wine after a long day"). One reviewer: "Truly has the service of a five-star hotel."</div>
+        <div class="hotel-perks">
+          <span class="hotel-perk">Free coffee &amp; tea 24/7</span>
+          <span class="hotel-perk">Triple rooms</span>
+          <span class="hotel-perk">Heated bathroom floors</span>
+          <span class="hotel-perk">Eco-certified</span>
+        </div>
+        <div class="hotel-rating"><span class="stars">★★★★</span> 4.7 / 5 &nbsp;·&nbsp; 1,502 reviews</div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-header">
+        <div class="hotel-arr">11th arrondissement · République</div>
+        <div class="hotel-name">Le Général Hotel</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">From €100 <span>/night</span></div>
+        <div class="hotel-vibe">Bold, eclectic boutique right by Place de la République — one of Paris's best-connected metro hubs. Sauna, gym, and great staff. "Easy walking/transit anywhere you want to go."</div>
+        <div class="hotel-perks">
+          <span class="hotel-perk">Sauna + spa</span>
+          <span class="hotel-perk">Fitness centre</span>
+          <span class="hotel-perk">République Metro hub (5 lines)</span>
+          <span class="hotel-perk">24h reception</span>
+        </div>
+        <div class="hotel-rating"><span class="stars">★★★★</span> 4.8 / 5 &nbsp;·&nbsp; 1,112 reviews</div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-header">
+        <div class="hotel-arr">11th arrondissement · Saint-Ambroise</div>
+        <div class="hotel-name">Gardette Park Hotel</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">From €80 <span>/night</span></div>
+        <div class="hotel-vibe">The most family-specific pick. Faces a quiet park square with a real playground directly outside. Surrounded by affordable bistros and bakeries. Most peaceful and budget-friendly option.</div>
+        <div class="hotel-perks">
+          <span class="hotel-perk">Park + playground outside</span>
+          <span class="hotel-perk">Family rooms</span>
+          <span class="hotel-perk">Very quiet neighbourhood</span>
+          <span class="hotel-perk">Affordable bistros nearby</span>
+        </div>
+        <div class="hotel-rating"><span class="stars">★★★</span> 3.9 / 5 &nbsp;·&nbsp; 460 reviews</div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-header">
+        <div class="hotel-arr">13th arrondissement · Gobelins</div>
+        <div class="hotel-name">Hôtel Henriette</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">From €120 <span>/night</span></div>
+        <div class="hotel-vibe">Bohemian hideaway with a flower-filled courtyard. Vintage décor, incredibly warm staff. "Les Gobelins was a lovely area, lots of great restaurants. Right near a metro stop." Quietest option on the list.</div>
+        <div class="hotel-perks">
+          <span class="hotel-perk">Flower-filled courtyard</span>
+          <span class="hotel-perk">Free water refill station</span>
+          <span class="hotel-perk">AC in rooms</span>
+          <span class="hotel-perk">24h reception</span>
+        </div>
+        <div class="hotel-rating"><span class="stars">★★★★</span> 4.8 / 5 &nbsp;·&nbsp; 666 reviews</div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-header">
+        <div class="hotel-arr">9th arrondissement · Grands Boulevards</div>
+        <div class="hotel-name">Hôtel Bienvenue</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">From €100 <span>/night</span></div>
+        <div class="hotel-vibe">Unique bonus: weekly cooking classes on-site. Located in a genuine local neighbourhood north of the tourist zone. "Quiet, nice and safe hotel. Courtyard was cute. Staff friendly and helpful."</div>
+        <div class="hotel-perks">
+          <span class="hotel-perk">On-site cooking classes</span>
+          <span class="hotel-perk">Charming courtyard</span>
+          <span class="hotel-perk">Triple room available</span>
+          <span class="hotel-perk">Local neighbourhood feel</span>
+        </div>
+        <div class="hotel-rating"><span class="stars">★★★</span> 4.1 / 5 &nbsp;·&nbsp; 443 reviews</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="margin-top: 1.5rem; padding: 1rem 1.5rem; background: var(--light); border: 1px solid var(--border); border-radius: 12px;">
+    <p style="font-size: 13px; color: var(--slate); line-height: 1.7;"><strong style="color:var(--deep)">Important for groups:</strong> Paris hotel rooms are famously small, and occupancy laws are strictly enforced. When booking, always search for "triple" or "communicating/interconnecting rooms" and confirm bed configuration directly with the hotel. All six hotels above have been chosen because they offer rooms suitable for families — call ahead.</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- BOOKING CHECKLIST -->
+<section id="booking" class="section">
+  <p class="section-label">Part 5</p>
+  <h2 class="section-title">Booking checklist</h2>
+  <p class="section-intro">Everything you need to book, in the right order, to avoid sold-out tickets and overpriced last-minute fares.</p>
+
+  <div class="checklist">
+    <div class="check-item">
+      <div class="check-num">1</div>
+      <div class="check-text">
+        <strong>Book Paris hotel first</strong>
+        <p>Prices rise fast in June. Book 6–8 weeks ahead. Search booking.com or hotels.com for "triple rooms" or "family rooms" in the 11th or 9th arrondissement.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">2</div>
+      <div class="check-text">
+        <strong>Train tickets: Koblenz → Paris</strong>
+        <p>Book on int.bahn.de or thetrainline.com. Aim for a 7–8am departure to arrive by noon. Cheapest fares released ~3–6 months ahead.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">3</div>
+      <div class="check-text">
+        <strong>Eiffel Tower timed entry</strong>
+        <p>Book at ticket.toureiffel.paris. 2nd floor sufficient; the summit adds cost and queue time. June fills up 4–6 weeks out.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">4</div>
+      <div class="check-text">
+        <strong>Louvre timed entry</strong>
+        <p>Book at ticketlouvre.fr. Enter via Richelieu Passage to avoid the pyramid queue. Free for under-18s but still need a timed slot.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">5</div>
+      <div class="check-text">
+        <strong>Notre-Dame timed entry</strong>
+        <p>Reopened Dec 2024. Book at notre-dame.fr. Free entry but slots are limited — book as early as possible.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">6</div>
+      <div class="check-text">
+        <strong>Versailles passport ticket</strong>
+        <p>Book at chateauversailles.fr. Covers palace + gardens. Free for under-18s but still need a reservation. Arrives before 9am to beat crowds.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">7</div>
+      <div class="check-text">
+        <strong>Musée d'Orsay</strong>
+        <p>Book at musee-orsay.fr. Free for under-18s. Timed entry recommended — queues can be long in peak season.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">8</div>
+      <div class="check-text">
+        <strong>Sainte-Chapelle</strong>
+        <p>Book at sainte-chapelle.fr. Free for under-18s. Small chapel — best visited on a sunny afternoon for the full stained-glass effect.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">9</div>
+      <div class="check-text">
+        <strong>Paris Metro transport</strong>
+        <p>Buy a carnet of 10 tickets or load a Navigo Easy card. Kids 4–10 pay child fare; under 4 free. Tap in and out with contactless — no paper tickets needed.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">10</div>
+      <div class="check-text">
+        <strong>Day-trip train tickets</strong>
+        <p>For Cologne, Trier, Heidelberg: check the Länder-Ticket day pass — covers up to 5 people on regional trains for one flat rate. Buy on int.bahn.de.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">11</div>
+      <div class="check-text">
+        <strong>Chocolate Museum workshops</strong>
+        <p>If doing Cologne: book praline-making workshops at schokoladenmuseum.de in advance. For kids 8+ — one of the most memorable activities on this trip.</p>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-num">12</div>
+      <div class="check-text">
+        <strong>Travel insurance</strong>
+        <p>Strongly recommended for a group trip. Covers train delays (common!), cancellations, and medical emergencies. Get a policy covering all travellers in the group.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Family Travel Guide &nbsp;·&nbsp; Koblenz, Germany &nbsp;·&nbsp; <strong>June 2025</strong></p>
+  <p style="margin-top:6px; font-size:12px;">Prices and times are estimates based on research — always verify on official booking sites before purchasing.</p>
+</footer>
+
+<script>
+function showDay(id, btn) {
+  document.querySelectorAll('.day-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.day-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
